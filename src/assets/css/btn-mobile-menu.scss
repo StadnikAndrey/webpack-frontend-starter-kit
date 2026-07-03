@@ -1,0 +1,41 @@
+.mobile-menu-btn {
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    outline: none;
+    display: none;
+    z-index: map-get($zindex, mobile-menu-btn);
+    &::before,
+    &::after {
+        content: "";
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: #fff;
+    }
+    &::before {
+        margin-bottom: 4px;
+    }
+    &__line {
+        display: block;
+        width: 25px;
+        height: 2px;
+        background-color: #fff;
+        margin-bottom: 4px;
+    }
+}
+.mobile-menu-btn--close-js {
+    .mobile-menu-btn__line {
+        opacity: 0;
+    }
+    &::before {
+        transform: translateY(6px) rotate(135deg);
+    }
+    &::after {
+        transform: translateY(-6px) rotate(-135deg);
+    }
+}
+
+.scrim {
+    display: none;
+}

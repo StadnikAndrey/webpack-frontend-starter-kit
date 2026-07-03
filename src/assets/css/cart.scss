@@ -1,0 +1,101 @@
+.cart {
+    padding-top: 25px;
+    &__title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+    &__content {
+        display: flex;
+        gap: 25px;
+    }
+    &__items {
+        flex: 1;
+        background-color: #f3f3f3;
+        padding: 15px 15px 0 15px;
+    }
+    &__item {
+        box-shadow:
+            0 1px 4px rgba(0, 0, 0, 0.2),
+            -23px 0 20px -23px rgba(0, 0, 0, 0.2),
+            23px 0 20px -23px rgba(0, 0, 0, 0.2),
+            inset 0 0 40px rgba(0, 0, 0, 0.1);
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+    &__item-part {
+        display: flex;
+        gap: 15px;
+        padding: 15px 0;
+        border-bottom: 2px solid #fff;
+    }
+    &__part-data {
+        flex: 1;
+    }
+    &__part-data-title {
+        font-weight: 500;
+        margin-bottom: 15px;
+    }
+    &__part-data-item {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+    &__part-data-name {
+        width: 150px;
+    }
+    &__part-data-value {
+        font-weight: 500;
+        flex: 1;
+    }
+    &__part-ext-board {
+        margin-bottom: 10px;
+    }
+
+    &__part-ext-board-disks {
+        font-weight: 300;
+        font-size: 14px;
+    }
+    &__part-price {
+        width: 25%;
+        font-weight: bold;
+    }
+    &__part-number {
+        width: 15%;
+    }
+    &__part-number-title {
+        margin-bottom: 2px;
+    }
+    &__part-number-inp {
+        max-width: 100%;
+    }
+    &__part-delete {
+        width: fit-content;
+    }
+    &__total {
+        width: 25%;
+    }
+    &__total-inner {
+        background-color: #c0e7a8;
+        padding: 15px;
+        position: sticky;
+        top: 10px;
+    }
+    &__total-price {
+        display: flex;
+        gap: 20px;
+        justify-content: space-between;
+        font-weight: bolder;
+        margin-bottom: 20px;
+    }
+
+    &__total-btn {
+        background-color: #000000;
+        color: #fff;
+        padding: 12px;
+        width: 100%;
+    }
+}
+
+@import "media/cart.scss";

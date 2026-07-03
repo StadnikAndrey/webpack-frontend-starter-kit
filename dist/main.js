@@ -1,0 +1,1 @@
+!function(){"use strict";var e,t;e=document.querySelector(".header__btn-menu"),t=document.querySelector(".header__menu"),e&&t&&e.addEventListener("click",(function(e){var l=parseFloat(getComputedStyle(t).maxHeight);console.log(t.scrollHeight,l),l>0||isNaN(l)?t.style.maxHeight=0:t.style.maxHeight=t.scrollHeight+"px"}))}();

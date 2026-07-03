@@ -1,0 +1,15 @@
+@import 'reset.local.css';
+@import 'normalize.css';  
+@import '../fonts/stylesheet.css';
+// @import 'color_theme.css';
+
+@import '_vars.scss'; 
+ 
+@import 'global.scss';
+// @import 'btn-mobile-menu.scss';
+@import 'index.scss';
+@import 'dedicated.scss';
+@import 'dedicated-tariff.scss';
+@import 'cart.scss';
+
+@import 'hover.scss';
